@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "society-dues-guard"
+version = "0.1.0"
+description = "Offline service-charge and sinking-fund dues audit for Bangladesh flat owners' associations: allocation, arrears aging, EN/BN reminders."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [{ name = "Abu Samet Ibna Haque" }]
+keywords = ["bangladesh", "apartment", "service-charge", "sinking-fund", "arrears", "real-estate"]
+
+[project.scripts]
+society-dues-guard = "society_dues_guard.cli:main"
+
+[tool.setuptools]
+packages = ["society_dues_guard"]
