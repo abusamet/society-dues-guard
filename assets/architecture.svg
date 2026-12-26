@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="300" viewBox="0 0 1280 300">
+<rect width="1280" height="300" fill="#0b1f3a"/>
+<rect x="40" y="90" width="210" height="120" rx="14" fill="#123a5f" stroke="#c9a227" stroke-width="2"/>
+<text x="145" y="135" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" fill="#ffffff">units.csv</text>
+<text x="145" y="168" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#b8c7dd">flats, owners,</text>
+<text x="145" y="194" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#b8c7dd">area, arrears</text>
+<text x="268" y="158" text-anchor="middle" font-size="30" fill="#c9a227">→</text>
+<rect x="288" y="90" width="210" height="120" rx="14" fill="#123a5f" stroke="#c9a227" stroke-width="2"/>
+<text x="393" y="135" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" fill="#ffffff">payments.csv</text>
+<text x="393" y="168" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#b8c7dd">receipts by</text>
+<text x="393" y="194" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#b8c7dd">fund</text>
+<text x="516" y="158" text-anchor="middle" font-size="30" fill="#c9a227">→</text>
+<rect x="536" y="90" width="210" height="120" rx="14" fill="#123a5f" stroke="#c9a227" stroke-width="2"/>
+<text x="641" y="135" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" fill="#ffffff">Allocate</text>
+<text x="641" y="168" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#b8c7dd">equal / per sq ft</text>
+<text x="641" y="194" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#b8c7dd">overrides carved out</text>
+<text x="764" y="158" text-anchor="middle" font-size="30" fill="#c9a227">→</text>
+<rect x="784" y="90" width="210" height="120" rx="14" fill="#123a5f" stroke="#c9a227" stroke-width="2"/>
+<text x="889" y="135" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" fill="#ffffff">Audit</text>
+<text x="889" y="168" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#b8c7dd">status, aging,</text>
+<text x="889" y="194" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#b8c7dd">late-fee rule</text>
+<text x="1012" y="158" text-anchor="middle" font-size="30" fill="#c9a227">→</text>
+<rect x="1032" y="90" width="210" height="120" rx="14" fill="#123a5f" stroke="#c9a227" stroke-width="2"/>
+<text x="1137" y="135" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" fill="#ffffff">Report</text>
+<text x="1137" y="168" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#b8c7dd">collection rate</text>
+<text x="1137" y="194" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#b8c7dd">EN/BN drafts</text>
+<text x="640" y="55" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#ffffff">How Society Dues Guard works</text>
+<text x="640" y="260" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="19" fill="#b8c7dd">Fully offline · Python standard library only · phones masked · no message is sent for you</text>
+</svg>

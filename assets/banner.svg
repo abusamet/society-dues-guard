@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0b1f3a"/><stop offset="1" stop-color="#123a5f"/>
+  </linearGradient></defs>
+  <rect width="1280" height="360" fill="url(#g)"/>
+  <circle cx="1080" cy="90" r="150" fill="#c9a227" opacity="0.16"/>
+  <circle cx="1160" cy="300" r="90" fill="#2dd4bf" opacity="0.14"/>
+  <g fill="none" stroke="#c9a227" stroke-width="6">
+    <rect x="1020" y="120" width="150" height="170"/>
+    <path d="M1050 160h30M1110 160h30M1050 205h30M1110 205h30M1050 250h30M1110 250h30"/>
+  </g>
+  <text x="80" y="150" font-family="Segoe UI, Arial, sans-serif" font-size="72" font-weight="700" fill="#ffffff">Society Dues Guard</text>
+  <text x="82" y="215" font-family="Segoe UI, Arial, sans-serif" font-size="30" fill="#c9a227">Service charge and sinking fund, never mixed up again.</text>
+  <text x="82" y="275" font-family="Segoe UI, Arial, sans-serif" font-size="24" fill="#b8c7dd">Offline dues audit for Bangladesh flat owners' associations · EN / বাংলা</text>
+</svg>
