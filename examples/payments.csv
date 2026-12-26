@@ -1,0 +1,6 @@
+flat_id,month,amount,paid_date,method,receipt_no,fund
+A1,2026-12,3850,2026-12-08,bkash,R-1001,any
+A2,2026-12,3000,2026-12-20,bank,R-1002,service
+A4,2026-12,3850,2026-12-09,cash,R-1003,any
+B1,2026-12,5000,2026-12-05,bkash,R-1004,any
+ZZ,2026-12,1000,2026-12-05,cash,R-1005,any
